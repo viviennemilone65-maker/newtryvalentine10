@@ -1,0 +1,22 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  background: radial-gradient(circle, #0d0d12, #000);
+  font-family: Georgia, serif;
+}
+
+canvas {
+  display: block;
+}
+
+#message {
+  position: fixed;
+  bottom: 40px;
+  width: 100%;
+  text-align: center;
+  color: #ffd6e0;
+  font-size: 22px;
+  opacity: 0;
+  transition: opacity 1.2s ease;
+  text-shadow: 0 0 12px rgba(255,120,160,0.6);
+}
